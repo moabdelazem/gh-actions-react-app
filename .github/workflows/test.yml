@@ -1,0 +1,20 @@
+name: Running Tests
+on: [ push, pull_request ]
+jobs:
+    run-tests:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout Code
+              uses: actions/checkout@v5
+
+            - name: Setup Nodejs
+              uses: actions/setup-node@v6
+              with:
+                  node-version: "22"
+                  cache: "npm"
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Running tests
+              run: npm test

@@ -1,11 +1,22 @@
 .help-box {
-  padding: 1rem;
-  border-radius: 4px;
-  margin: 1;
+  padding: 1.25rem;
+  border-radius: 18px;
   flex: 1;
+  text-align: left;
+  background: linear-gradient(180deg, #102a43 0%, #163d5c 100%);
+  color: #f0f4f8;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 32px rgba(16, 42, 67, 0.18);
 }
 
 .help-box h2 {
-  color: #97a2a2;
+  margin-top: 0;
+  color: #ffd082;
   font-size: 1.05rem;
+}
+
+.help-box p {
+  margin-bottom: 0;
+  line-height: 1.6;
+  color: #d9e2ec;
 }
