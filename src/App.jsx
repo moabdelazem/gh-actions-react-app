@@ -1,4 +1,5 @@
 import MainContent from './components/MainContent';
+import LearningPath from './components/LearningPath';
 import logo from './assets/images/logo.png';
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
           <p>Practical concepts, clean examples, and quick references.</p>
         </div>
       </header>
+      <LearningPath />
       <section className="content-shell">
         <MainContent />
       </section>
