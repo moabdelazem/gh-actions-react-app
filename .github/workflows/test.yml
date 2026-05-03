@@ -1,4 +1,4 @@
-name: Running Tests
+name: Running Tests & Deploy
 on: [ push, pull_request ]
 jobs:
     run-tests:
@@ -18,3 +18,24 @@ jobs:
 
             - name: Running tests
               run: npm test
+
+    deploy:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout Code
+              uses: actions/checkout@v5
+
+            - name: Setup Nodejs
+              uses: actions/setup-node@v6
+              with:
+                  node-version: "22"
+                  cache: "npm"
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Build the project
+              run: npm run build
+
+            - name: Deploy
+              run: echo "Deploying..."
